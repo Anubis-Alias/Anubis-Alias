@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AnubisAlias Token</title>
+  <style>
+    body {
+      background: #111;
+      color: #f1e9d2;
+      font-family: Arial, sans-serif;
+      padding: 40px;
+      text-align: center;
+    }
+    img {
+      width: 180px;
+      margin-top: 20px;
+    }
+    .box {
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+      display: inline-block;
+      margin-top: 25px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🐺 AnubisAlias (ANU)</h1>
+  <p>Ein spirituell inspiriertes Token auf der BNB Smart Chain.</p>
+
+  <div class="box">
+    <h3>Contract-Adresse:</h3>
+    <p><b>0x8240B661375D75577d2A2A00bD903A207D28ab1e</b></p>
+  </div>
+
+  <img src="logo.png" alt="Token Logo" />
+
+  <p style="margin-top: 30px;">
+    © 2025 AnubisAlias
+  </p>
+</body>
+</html>
